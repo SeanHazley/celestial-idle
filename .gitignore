@@ -1,0 +1,7 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Web export build output (rebuild from export_presets.cfg)
+/Celestial Idle.*
+/exports/

@@ -1,0 +1,7 @@
+# Replace game_id after creating the game in the Wavedash dashboard
+# (or run `wavedash init` from this folder).
+game_id = "j9758egbnfs2tpqvwzgzeqf798e4c4a"
+upload_dir = "./exports/web"
+
+[godot]
+version = "4.7-stable"
